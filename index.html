@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Best Men Moving — professional residential, commercial, and long-distance moving services across Toronto, the GTA, and major Canadian cities. Licensed, insured, and Google Guaranteed. Free estimate in 60 seconds.">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Best Men Moving — Stress-Free Residential &amp; Commercial Moving in Toronto &amp; the GTA</title>
+<script src="https://tracking-params.pages.dev/persist-url-params.min.js"></script>
+<script>var $wc_load=function(a){return JSON.parse(JSON.stringify(a))},$wc_leads=$wc_leads||{doc:{url:$wc_load(document.URL),ref:$wc_load(document.referrer),search:$wc_load(location.search),hash:$wc_load(location.hash)}};</script> <script src="//s.ksrndkehqnwntyxlhgto.com/167843.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* ──────────────────────────────────────────
+   TOKENS
+────────────────────────────────────────── */
+:root {
+  --ink:       #0e2a47;
+  --ink-2:     #0a1f36;
+  --ink-60:    rgba(14,42,71,.62);
+  --ink-30:    rgba(14,42,71,.3);
+  --fire:      #f0b429;
+  --fire-d:    #d99a10;
+  --fire-glow: rgba(240,180,41,.18);
+  --sand:      #F6F8FB;
+  --line:      #E5EAF1;
+  --white:     #FFFFFF;
+  --star:      #ffc400;
+  --green:     #2bb673;
+  --r:         12px;
+  --t:         .2s ease;
+  --max:       1360px;
+}
+
+/* ──────────────────────────────────────────
+   BASE
+────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }
+img { display: block; max-width: 100%; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* ──────────────────────────────────────────
+   UTILITY
+────────────────────────────────────────── */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 48px; }
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--fire-d); padding: 5px 12px;
+  background: var(--fire-glow); border-radius: 100px;
+}
+.tag svg { width: 10px; height: 10px; fill: var(--fire-d); flex-shrink: 0; }
+
+/* ──────────────────────────────────────────
+   TOPBAR
+────────────────────────────────────────── */
+.topbar {
+  background: var(--ink);
+  color: rgba(255,255,255,.72);
+  font-size: 13px; font-weight: 500;
+  text-align: center; padding: 10px 24px;
+  position: sticky; top: 0; z-index: 99;
+  letter-spacing: .01em;
+}
+.topbar a {
+  color: #fff; font-weight: 700;
+  border-bottom: 1px solid var(--fire); padding-bottom: 1px;
+  margin: 0 4px;
+}
+
+/* ──────────────────────────────────────────
+   NAV
+────────────────────────────────────────── */
+.nav {
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  position: sticky; top: 37px; z-index: 98;
+  padding: 0 48px;
+}
+.nav-inner {
+  max-width: var(--max); margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 76px;
+}
+.logo { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.tr-logo-img { height: 52px; width: auto; }
+.nav-phone { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
+.nav-phone small { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-60); }
+.nav-phone a {
+  font-size: 22px; font-weight: 700; color: var(--ink);
+  display: flex; align-items: center; gap: 7px;
+  transition: color var(--t); font-family: 'Sora', sans-serif;
+}
+.nav-phone a:hover { color: var(--fire-d); }
+.nav-phone a svg { width: 18px; height: 18px; stroke: var(--fire-d); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn-nav {
+  background: var(--fire); color: var(--ink);
+  font-size: 14px; font-weight: 700;
+  padding: 13px 24px; border-radius: 8px;
+  transition: background var(--t), transform var(--t);
+  white-space: nowrap; flex-shrink: 0;
+}
+.btn-nav:hover { background: var(--fire-d); transform: translateY(-1px); }
+
+/* ──────────────────────────────────────────
+   HERO
+────────────────────────────────────────── */
+.hero {
+  background: var(--ink);
+  color: #fff;
+  padding: 96px 48px 64px;
+  overflow: hidden;
+  position: relative;
+  background-image: url('hero-bg.webp');
+  background-size: cover;
+  background-position: center;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(115deg, rgba(10,31,54,.94) 0%, rgba(14,42,71,.82) 55%, rgba(14,42,71,.6) 100%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  width: 640px; height: 640px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(240,180,41,.22) 0%, transparent 70%);
+  right: -120px; top: -180px;
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: var(--max); margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 440px;
+  gap: 72px; align-items: start;
+  position: relative; z-index: 1;
+}
+.hero-left { padding-bottom: 0; }
+.hero-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em;
+  color: rgba(255,255,255,.6);
+  margin-bottom: 26px;
+}
+.hero-tag .live-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--green);
+  box-shadow: 0 0 0 2px rgba(43,182,115,.3);
+  animation: ping 2s ease infinite;
+}
+@keyframes ping {
+  0%, 100% { box-shadow: 0 0 0 2px rgba(43,182,115,.3); }
+  50%       { box-shadow: 0 0 0 5px rgba(43,182,115,.1); }
+}
+.hero-h1 {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(40px, 5vw, 66px);
+  font-weight: 800; line-height: 1.07;
+  margin-bottom: 22px;
+  letter-spacing: -.02em;
+}
+.hero-h1 .keyword { color: var(--fire); font-style: italic; display: block; }
+.hero-rating {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 20px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,.85);
+}
+.hero-rating .stars { color: var(--star); letter-spacing: 2px; font-size: 16px; }
+.hero-sub {
+  font-size: 18px; line-height: 1.7;
+  color: rgba(255,255,255,.66);
+  max-width: 520px; margin-bottom: 32px;
+  font-weight: 400;
+}
+.hero-trust {
+  display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+.ht-item {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 600; color: rgba(255,255,255,.66);
+}
+.ht-item svg {
+  width: 16px; height: 16px; flex-shrink: 0;
+  stroke: var(--fire); fill: none;
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.ht-sep { width: 1px; height: 16px; background: rgba(255,255,255,.15); }
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-fire {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--fire); color: var(--ink);
+  font-size: 16px; font-weight: 700;
+  padding: 17px 32px; border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(240,180,41,.4);
+  transition: background var(--t), transform var(--t), box-shadow var(--t);
+}
+.btn-fire:hover { background: var(--fire-d); transform: translateY(-2px); box-shadow: 0 14px 40px rgba(240,180,41,.5); }
+.btn-fire svg { width: 18px; height: 18px; stroke: var(--ink); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.btn-ghost-white {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: transparent; color: rgba(255,255,255,.85);
+  font-size: 16px; font-weight: 600;
+  padding: 17px 28px; border-radius: 10px;
+  border: 1.5px solid rgba(255,255,255,.25);
+  transition: border-color var(--t), color var(--t), background var(--t);
+}
+.btn-ghost-white:hover { border-color: rgba(255,255,255,.5); color: #fff; background: rgba(255,255,255,.06); }
+.btn-ghost-white svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ── HERO FORM CARD ── */
+.hero-card {
+  background: #fff; color: var(--ink);
+  border-radius: 20px;
+  padding: 32px 30px 28px;
+  box-shadow: 0 24px 80px rgba(0,0,0,.45);
+  position: relative; z-index: 2;
+  margin-top: 8px;
+}
+.hc-eyebrow {
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--fire-d); margin-bottom: 6px;
+}
+.hc-title {
+  font-family: 'Sora', sans-serif;
+  font-size: 22px; font-weight: 700;
+  color: var(--ink); margin-bottom: 20px; line-height: 1.2;
+}
+.hc-field { margin-bottom: 13px; }
+.hc-field label {
+  display: block; font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-60); margin-bottom: 7px;
+}
+.hc-input-row {
+  display: flex; align-items: center;
+  border: 1.5px solid var(--line); border-radius: 10px;
+  overflow: hidden; background: var(--sand);
+  transition: border-color var(--t), background var(--t);
+}
+.hc-input-row:focus-within { border-color: var(--fire); background: #fff; }
+.hc-icon {
+  width: 48px; height: 50px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  border-right: 1.5px solid var(--line);
+}
+.hc-icon svg { width: 18px; height: 18px; stroke: var(--ink-30); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.hc-input-row:focus-within .hc-icon svg { stroke: var(--fire-d); }
+.hc-input-row input {
+  flex: 1; padding: 0 16px; height: 50px; border: none; outline: none;
+  font-family: 'Inter', sans-serif; font-size: 14px;
+  color: var(--ink); background: transparent;
+}
+.hc-input-row input::placeholder { color: var(--ink-30); }
+.hc-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.hc-row2 .hc-field { min-width: 0; }
+.hc-row2 .hc-input-row { min-width: 0; }
+.hc-row2 .hc-input-row input { min-width: 0; }
+.btn-hc-submit {
+  width: 100%; background: var(--fire); color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  font-size: 17px; font-weight: 700;
+  padding: 16px; border-radius: 10px;
+  margin-top: 8px;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  transition: background var(--t), transform var(--t);
+  box-shadow: 0 6px 24px rgba(240,180,41,.35);
+}
+.btn-hc-submit:hover { background: var(--fire-d); transform: translateY(-1px); }
+.btn-hc-submit svg { width: 18px; height: 18px; stroke: var(--ink); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.hc-note {
+  font-size: 11px; color: var(--ink-30); text-align: center;
+  margin-top: 12px; line-height: 1.6;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+}
+.hc-note svg { width: 12px; height: 12px; stroke: var(--ink-30); fill: none; stroke-width: 2; flex-shrink: 0; }
+
+/* ── SOCIAL PROOF STRIP ── */
+.proof-strip { background: var(--sand); border-bottom: 1px solid var(--line); }
+.proof-strip-inner {
+  max-width: var(--max); margin: 0 auto; padding: 0 48px;
+  display: flex; align-items: stretch;
+}
+.ps-item {
+  flex: 1; display: flex; align-items: center; gap: 12px;
+  padding: 22px 24px;
+  border-right: 1px solid var(--line);
+  transition: background var(--t);
+}
+.ps-item:last-child { border-right: none; }
+.ps-icon {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: #fff; border: 1.5px solid var(--line);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.ps-icon svg { width: 20px; height: 20px; stroke: var(--fire-d); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ps-label { font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.3; }
+.ps-sub { font-size: 11px; color: var(--ink-60); margin-top: 1px; }
+
+/* ── WHY US ── */
+.why-sec { padding: 92px 48px; background: var(--sand); }
+.why-head {
+  max-width: var(--max); margin: 0 auto 56px;
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 32px;
+}
+.why-head-left .tag { margin-bottom: 16px; }
+.why-h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(30px, 3.4vw, 46px);
+  font-weight: 800; line-height: 1.1; letter-spacing: -.02em;
+}
+.why-h2 em { color: var(--fire-d); font-style: italic; }
+.why-head-right { font-size: 15px; color: var(--ink-60); max-width: 380px; line-height: 1.7; font-weight: 400; flex-shrink: 0; }
+.why-grid {
+  max-width: var(--max); margin: 0 auto;
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  gap: 2px; background: var(--line); border-radius: 16px; overflow: hidden;
+}
+.why-card {
+  background: #fff; padding: 34px 26px;
+  transition: background var(--t);
+  position: relative; overflow: hidden;
+}
+.why-card::before {
+  content: '';
+  position: absolute; top: -40px; right: -40px;
+  width: 160px; height: 160px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(240,180,41,.08) 0%, transparent 70%);
+  pointer-events: none; transition: transform .3s ease;
+}
+.why-card:hover { background: var(--sand); }
+.why-card:hover::before { transform: scale(1.4); }
+.wc-num {
+  font-family: 'Sora', sans-serif;
+  font-size: 50px; font-weight: 800; line-height: 1;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, var(--fire) 0%, rgba(240,180,41,.2) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  position: relative; z-index: 1;
+}
+.wc-icon {
+  width: 46px; height: 46px; border-radius: 12px;
+  background: var(--sand);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px; position: relative; z-index: 1;
+}
+.wc-title, .wc-body { position: relative; z-index: 1; }
+.wc-icon svg { width: 23px; height: 23px; stroke: var(--ink); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.wc-title { font-size: 16px; font-weight: 700; margin-bottom: 9px; line-height: 1.3; }
+.wc-body { font-size: 13.5px; color: var(--ink-60); line-height: 1.65; }
+/* ── SERVICES (photo-led) ── */
+.services-sec { padding: 92px 48px; background: var(--white); }
+.services-inner { max-width: var(--max); margin: 0 auto; }
+.services-head { text-align: center; margin-bottom: 52px; }
+.services-head .tag { margin-bottom: 16px; }
+.services-h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(30px, 3.4vw, 46px);
+  font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-bottom: 14px;
+}
+.services-h2 em { color: var(--fire-d); font-style: italic; }
+.services-sub { font-size: 16px; color: var(--ink-60); max-width: 560px; margin: 0 auto; line-height: 1.7; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.svc-card {
+  background: #fff; border-radius: 16px; overflow: hidden;
+  border: 1.5px solid var(--line);
+  transition: border-color var(--t), box-shadow var(--t), transform var(--t);
+  display: flex; flex-direction: column;
+}
+.svc-card:hover { border-color: var(--fire); box-shadow: 0 12px 44px rgba(14,42,71,.12); transform: translateY(-4px); }
+.svc-photo { position: relative; height: 168px; overflow: hidden; }
+.svc-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.svc-card:hover .svc-photo img { transform: scale(1.06); }
+.svc-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(14,42,71,.45) 100%); }
+.svc-chip {
+  position: absolute; left: 14px; bottom: 12px; z-index: 1;
+  display: inline-flex; align-items: center; gap: 7px;
+  background: rgba(255,255,255,.92); color: var(--ink);
+  font-size: 11px; font-weight: 700; padding: 6px 11px; border-radius: 100px;
+}
+.svc-chip svg { width: 14px; height: 14px; stroke: var(--fire-d); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.svc-body-wrap { padding: 22px 24px 26px; flex: 1; }
+.svc-title { font-size: 18px; font-weight: 700; margin-bottom: 8px; font-family: 'Sora', sans-serif; }
+.svc-body { font-size: 14px; color: var(--ink-60); line-height: 1.7; }
+
+/* ── REVIEWS / SOCIAL PROOF ── */
+.reviews-sec { padding: 92px 48px; background: var(--sand); }
+.reviews-inner { max-width: var(--max); margin: 0 auto; }
+.reviews-top { text-align: center; margin-bottom: 44px; }
+.reviews-top .tag { margin-bottom: 16px; }
+.reviews-h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(30px, 3.4vw, 46px);
+  font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-bottom: 12px;
+}
+.reviews-h2 em { color: var(--fire-d); font-style: italic; }
+.reviews-score { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.reviews-score .stars { color: var(--star); font-size: 26px; letter-spacing: 3px; }
+.reviews-score .score-meta { font-size: 15px; color: var(--ink-60); font-weight: 600; }
+.reviews-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 8px;
+}
+.rev-shot {
+  border-radius: 14px; overflow: hidden;
+  border: 1.5px solid var(--line); background: #fff;
+  box-shadow: 0 6px 24px rgba(14,42,71,.06);
+  transition: transform var(--t), box-shadow var(--t);
+}
+.rev-shot:hover { transform: translateY(-3px); box-shadow: 0 12px 36px rgba(14,42,71,.12); }
+.rev-shot img { width: 100%; height: auto; display: block; }
+
+/* ── MAP ── */
+.map-sec { padding: 92px 48px; background: var(--ink); color: #fff; }
+.map-inner { max-width: var(--max); margin: 0 auto; }
+.map-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 52px; }
+.map-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--fire); padding: 5px 12px;
+  background: rgba(240,180,41,.15); border-radius: 100px; margin-bottom: 16px;
+}
+.map-h2 { font-family: 'Sora', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; }
+.map-h2 em { color: var(--fire); font-style: italic; }
+.map-layout { display: grid; grid-template-columns: 1fr 340px; gap: 40px; align-items: start; }
+.map-frame { border-radius: 16px; overflow: hidden; aspect-ratio: 16/9; border: 1.5px solid rgba(255,255,255,.1); box-shadow: 0 24px 80px rgba(0,0,0,.5); }
+.map-frame iframe { width: 100%; height: 100%; display: block; border: none; }
+.map-sidebar { display: flex; flex-direction: column; gap: 8px; }
+.map-sidebar-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.35); margin-bottom: 8px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,.1); }
+.map-city {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 16px; border-radius: 10px;
+  font-size: 14px; font-weight: 500; color: rgba(255,255,255,.72);
+  background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07);
+  transition: background var(--t), color var(--t), border-color var(--t);
+}
+.map-city:hover { background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.15); }
+.map-city-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--fire); flex-shrink: 0; }
+
+/* ── PROCESS ── */
+.process-sec { padding: 92px 48px; background: var(--white); }
+.process-inner { max-width: var(--max); margin: 0 auto; }
+.process-head { text-align: center; margin-bottom: 60px; }
+.process-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em;
+  color: var(--fire-d); padding: 5px 12px; background: var(--fire-glow); border-radius: 100px; margin-bottom: 16px;
+}
+.process-h2 { font-family: 'Sora', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; }
+.process-h2 em { color: var(--fire-d); font-style: italic; }
+.process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; position: relative; }
+.process-steps::before { content: ''; position: absolute; top: 32px; left: 10%; right: 10%; height: 2px; background: linear-gradient(90deg, transparent, rgba(240,180,41,.4), rgba(240,180,41,.4), transparent); pointer-events: none; }
+.p-step { text-align: center; position: relative; z-index: 1; }
+.p-step-num {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--fire-glow);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px; font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 800; color: var(--fire-d);
+}
+.p-step-title { font-size: 17px; font-weight: 700; margin-bottom: 8px; font-family: 'Sora', sans-serif; }
+.p-step-body { font-size: 14px; color: var(--ink-60); line-height: 1.7; }
+
+/* ── FAQ ── */
+.faq-sec { padding: 92px 48px; background: var(--sand); }
+.faq-inner { max-width: var(--max); margin: 0 auto; }
+.faq-head { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; margin-bottom: 48px; }
+.faq-head-left .tag { margin-bottom: 16px; }
+.faq-h2 { font-family: 'Sora', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-bottom: 16px; }
+.faq-h2 em { color: var(--fire-d); font-style: italic; }
+.faq-head-right { font-size: 15px; color: var(--ink-60); line-height: 1.8; padding-top: 8px; }
+.faq-head-right a { color: var(--fire-d); font-weight: 600; border-bottom: 1px solid var(--fire-glow); transition: border-color var(--t); }
+.faq-head-right a:hover { border-color: var(--fire-d); }
+.faq-list { display: flex; flex-direction: column; gap: 2px; background: var(--line); border-radius: 16px; overflow: hidden; }
+.faq-item { background: #fff; }
+.faq-btn {
+  width: 100%; text-align: left;
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 22px 30px; cursor: pointer;
+  font-size: 16px; font-weight: 600; color: var(--ink);
+  transition: background var(--t), color var(--t);
+}
+.faq-btn:hover { background: var(--sand); }
+.faq-item.open .faq-btn { background: var(--sand); color: var(--fire-d); }
+.faq-toggle { width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0; background: var(--sand); display: flex; align-items: center; justify-content: center; transition: background var(--t), transform var(--t); }
+.faq-item.open .faq-toggle { background: var(--fire); transform: rotate(45deg); }
+.faq-toggle svg { width: 12px; height: 12px; stroke: var(--ink); fill: none; stroke-width: 2.5; stroke-linecap: round; transition: stroke var(--t); }
+.faq-item.open .faq-toggle svg { stroke: var(--ink); }
+.faq-ans { padding: 0 30px; max-height: 0; overflow: hidden; font-size: 15px; color: var(--ink-60); line-height: 1.8; transition: max-height .35s ease, padding .35s ease; }
+.faq-item.open .faq-ans { max-height: 500px; padding: 0 30px 24px; }
+
+/* ── FOOTER FORM ── */
+.footer-form-sec { padding: 92px 48px; background: var(--white); }
+.ff-outer {
+  max-width: var(--max); margin: 0 auto;
+  background: var(--ink); border-radius: 24px;
+  padding: 68px 76px; position: relative; overflow: hidden;
+  display: grid; grid-template-columns: 1fr minmax(0, 520px); gap: 72px; align-items: start;
+}
+.ff-outer::before { content: ''; position: absolute; left: -100px; bottom: -100px; width: 460px; height: 460px; border-radius: 50%; background: radial-gradient(circle, rgba(240,180,41,.15) 0%, transparent 70%); pointer-events: none; }
+.ff-left { position: relative; z-index: 1; color: #fff; }
+.ff-eyebrow { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--fire); margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+.ff-eyebrow::before { content: ''; width: 24px; height: 2px; background: var(--fire); border-radius: 1px; }
+.ff-h2 { font-family: 'Sora', sans-serif; font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-bottom: 18px; }
+.ff-h2 em { color: var(--fire); font-style: italic; }
+.ff-body { font-size: 16px; color: rgba(255,255,255,.6); line-height: 1.7; margin-bottom: 36px; }
+.ff-contact-items { display: flex; flex-direction: column; gap: 18px; }
+.ff-ci { display: flex; align-items: center; gap: 14px; }
+.ff-ci-icon { width: 44px; height: 44px; border-radius: 10px; background: rgba(255,255,255,.07); flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+.ff-ci-icon svg { width: 20px; height: 20px; stroke: var(--fire); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ff-ci-label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,.35); margin-bottom: 3px; }
+.ff-ci-val { font-size: 16px; font-weight: 700; color: #fff; }
+.ff-ci-val a { color: #fff; transition: color var(--t); }
+.ff-ci-val a:hover { color: var(--fire); }
+.ff-right { position: relative; z-index: 1; min-width: 0; }
+.ff-form-card { background: #fff; border-radius: 20px; padding: 38px 34px; max-width: 100%; box-sizing: border-box; }
+.ff-form-title { font-family: 'Sora', sans-serif; font-size: 22px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.ff-form-sub { font-size: 13px; color: var(--ink-60); margin-bottom: 26px; }
+.ff-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ff-field { margin-bottom: 12px; }
+.ff-field.full { grid-column: 1 / -1; }
+.ff-field label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-60); margin-bottom: 6px; }
+.ff-inp-row { display: flex; align-items: center; border: 1.5px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--sand); transition: border-color var(--t), background var(--t); }
+.ff-inp-row:focus-within { border-color: var(--fire); background: #fff; }
+.ff-inp-icon { width: 44px; height: 46px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border-right: 1.5px solid var(--line); }
+.ff-inp-icon svg { width: 17px; height: 17px; stroke: var(--ink-30); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ff-inp-row:focus-within .ff-inp-icon svg { stroke: var(--fire-d); }
+.ff-inp-row input { flex: 1; padding: 0 14px; height: 46px; border: none; outline: none; font-family: 'Inter', sans-serif; font-size: 14px; color: var(--ink); background: transparent; }
+.ff-inp-row input::placeholder { color: var(--ink-30); }
+.btn-ff {
+  width: 100%; background: var(--fire); color: var(--ink);
+  font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 700;
+  padding: 16px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  margin-top: 6px; box-shadow: 0 6px 24px rgba(240,180,41,.35);
+  transition: background var(--t), transform var(--t);
+}
+.btn-ff:hover { background: var(--fire-d); transform: translateY(-1px); }
+.btn-ff svg { width: 18px; height: 18px; stroke: var(--ink); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.ff-disc { font-size: 11px; color: var(--ink-30); text-align: center; margin-top: 12px; line-height: 1.6; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ink-2);
+  color: rgba(255,255,255,.4);
+  padding: 28px 48px; font-size: 13px;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px;
+}
+footer strong { color: rgba(255,255,255,.65); }
+footer a { color: var(--fire); }
+
+/* ── CTA PHONE STRIP ── */
+.cta-strip { background: var(--fire); padding: 28px 48px; text-align: center; }
+.cta-strip-inner { max-width: var(--max); margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.cta-strip-text { font-size: 17px; font-weight: 600; color: var(--ink); }
+.cta-strip-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--ink); color: #fff;
+  font-size: 18px; font-weight: 800; font-family: 'Sora', sans-serif;
+  padding: 14px 28px; border-radius: 10px;
+  transition: transform var(--t), box-shadow var(--t); text-decoration: none;
+}
+.cta-strip-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+.cta-strip-btn svg { width: 20px; height: 20px; stroke: var(--fire); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.cta-strip.dark { background: var(--ink); }
+.cta-strip.dark .cta-strip-text { color: #fff; }
+.cta-strip.dark .cta-strip-btn { background: var(--fire); color: var(--ink); }
+.cta-strip.dark .cta-strip-btn svg { stroke: var(--ink); }
+
+/* ── INLINE FORM SUCCESS ── */
+.form-success { text-align: center; padding: 32px 16px; }
+.form-success-ring { width: 60px; height: 60px; border-radius: 50%; background: var(--fire-glow); margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; }
+.form-success-ring svg { width: 28px; height: 28px; stroke: var(--fire-d); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.form-success h3 { font-family: 'Sora', sans-serif; font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+.form-success p { font-size: 14px; color: var(--ink-60); max-width: 300px; margin: 0 auto 20px; line-height: 1.7; }
+.form-success .btn-call { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 700; padding: 14px 28px; border-radius: 10px; text-decoration: none; }
+.form-success .btn-call svg { width: 16px; height: 16px; stroke: var(--fire); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1100px) {
+  .why-grid { grid-template-columns: repeat(3, 1fr); }
+  .ff-outer { grid-template-columns: minmax(0, 1fr); gap: 48px; padding: 56px 48px; }
+  .map-layout { grid-template-columns: 1fr; }
+  .map-sidebar { flex-direction: row; flex-wrap: wrap; }
+  .map-city { flex: 0 0 auto; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .wrap { padding: 0 24px; }
+  .hero { padding: 64px 24px 24px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 44px; }
+  .hero-card { border-radius: 16px; margin-top: 0; }
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+  .faq-head { grid-template-columns: 1fr; gap: 16px; }
+  .ff-outer { padding: 48px 32px; }
+  .ff-row { grid-template-columns: 1fr; }
+  .ff-field.full { grid-column: auto; }
+  footer { flex-direction: column; text-align: center; }
+  .topbar { display: none; }
+  .nav { top: 0; }
+  nav .btn-nav { display: none; }
+  .why-sec, .reviews-sec, .map-sec, .faq-sec, .footer-form-sec, .services-sec, .process-sec { padding-left: 24px; padding-right: 24px; }
+  .proof-strip-inner { padding: 0 24px; overflow-x: auto; }
+  .process-steps { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+  .process-steps::before { display: none; }
+}
+@media (max-width: 640px) {
+  .hero-ctas { flex-direction: column; }
+  .hero-h1 { font-size: 38px; }
+  .hc-row2 { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .why-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .footer-form-sec { padding-left: 16px; padding-right: 16px; }
+  .ff-outer { padding: 28px 16px; gap: 32px; border-radius: 16px; }
+  .ff-form-card { padding: 32px 24px; border-radius: 16px; }
+  .cta-strip { padding: 24px; }
+  .cta-strip-inner { flex-direction: column; gap: 12px; }
+  .process-steps { grid-template-columns: 1fr; }
+  .map-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ TOPBAR ═══════════════════════════════════ -->
+<div class="topbar">
+  Licensed &amp; Insured &nbsp;·&nbsp; Google Guaranteed &nbsp;·&nbsp; Free estimate in 60 seconds &nbsp;·&nbsp; Serving Toronto, GTA &amp; major Canadian cities &nbsp;·&nbsp; Call now:
+  <a href="tel:+14375671632">+1 (437) 567-1632</a>
+</div>
+
+<!-- ═══ NAV ══════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <img src="logo.png" alt="Best Men Moving" class="tr-logo-img" width="242" height="96">
+    </div>
+    <div class="nav-phone">
+      <small>Free Estimate — Call Now</small>
+      <a href="tel:+14375671632">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+        +1 (437) 567-1632
+      </a>
+    </div>
+    <a class="btn-nav" href="#footer-form-card">Get a Free Quote</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ══════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+
+      <div class="hero-tag">
+        <span class="live-dot"></span>
+        Toronto · GTA · Canada-wide
+      </div>
+
+      <h1 class="hero-h1" id="hero-headline">
+        Stress-Free Moving<br>
+        <span class="keyword">with Best Men Moving</span>
+      </h1>
+
+      <div class="hero-rating">
+        <span class="stars">★★★★★</span>
+        100+ Happy Customers
+      </div>
+
+      <p class="hero-sub" id="hero-sub">
+        Professional residential, commercial, and long-distance moving services across Toronto, GTA, and major Canadian cities. Your trusted moving partner.
+      </p>
+
+      <div class="hero-trust">
+        <div class="ht-item">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Licensed &amp; Insured
+        </div>
+        <div class="ht-sep"></div>
+        <div class="ht-item">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          Google Guaranteed
+        </div>
+        <div class="ht-sep"></div>
+        <div class="ht-item">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Free Estimate in 60s
+        </div>
+        <div class="ht-sep"></div>
+        <div class="ht-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          5 Star Rating
+        </div>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#hero-form-card" class="btn-fire">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 13h4"/></svg>
+          Get a Free Quote
+        </a>
+        <a href="tel:+14375671632" class="btn-ghost-white">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+          Call +1 (437) 567-1632
+        </a>
+      </div>
+    </div>
+
+    <!-- HERO FORM -->
+    <div class="hero-card" id="hero-form-card">
+      <div class="hc-eyebrow">Quick Quote</div>
+      <div class="hc-title">Free estimate in 60 seconds</div>
+
+      <div class="hc-field">
+        <label>Pickup Location</label>
+        <div class="hc-input-row">
+          <div class="hc-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <input type="text" placeholder="123 Queen St W, Toronto ON" id="h-from">
+        </div>
+      </div>
+      <div class="hc-field">
+        <label>Drop-off Location</label>
+        <div class="hc-input-row">
+          <div class="hc-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <input type="text" placeholder="456 King St E, Mississauga ON" id="h-to">
+        </div>
+      </div>
+      <div class="hc-row2">
+        <div class="hc-field">
+          <label>First Name</label>
+          <div class="hc-input-row">
+            <div class="hc-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <input type="text" placeholder="Jane" id="h-firstname">
+          </div>
+        </div>
+        <div class="hc-field">
+          <label>Last Name</label>
+          <div class="hc-input-row">
+            <div class="hc-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <input type="text" placeholder="Doe" id="h-lastname">
+          </div>
+        </div>
+      </div>
+      <div class="hc-row2">
+        <div class="hc-field">
+          <label>Phone Number</label>
+          <div class="hc-input-row">
+            <div class="hc-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg></div>
+            <input type="tel" placeholder="(437) 000-0000" id="h-phone">
+          </div>
+        </div>
+        <div class="hc-field">
+          <label>Email Address</label>
+          <div class="hc-input-row">
+            <div class="hc-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <input type="email" placeholder="jane@email.com" id="h-email">
+          </div>
+        </div>
+      </div>
+      <div class="hc-field">
+        <label>Preferred Moving Date</label>
+        <div class="hc-input-row">
+          <div class="hc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <input type="date" id="h-date">
+        </div>
+      </div>
+
+      <button type="button" class="btn-hc-submit" onclick="submitHeroForm()">
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Request My Free Quote
+      </button>
+
+      <p class="hc-note">
+        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        No hidden fees · No obligation · We’ll reach out shortly
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROOF STRIP ═══════════════════════════════ -->
+<div class="proof-strip">
+  <div class="proof-strip-inner">
+    <div class="ps-item">
+      <div class="ps-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div>
+        <div class="ps-label">Licensed &amp; Insured</div>
+        <div class="ps-sub">Protected every step</div>
+      </div>
+    </div>
+    <div class="ps-item">
+      <div class="ps-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
+      <div>
+        <div class="ps-label">Google Guaranteed</div>
+        <div class="ps-sub">Backed by Google</div>
+      </div>
+    </div>
+    <div class="ps-item">
+      <div class="ps-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <div>
+        <div class="ps-label">100+ Happy Customers</div>
+        <div class="ps-sub">Trusted across the GTA</div>
+      </div>
+    </div>
+    <div class="ps-item">
+      <div class="ps-icon"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+      <div>
+        <div class="ps-label">100+ Moves</div>
+        <div class="ps-sub">Local &amp; long-distance</div>
+      </div>
+    </div>
+    <div class="ps-item">
+      <div class="ps-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="var(--star)" stroke="none"/></svg></div>
+      <div>
+        <div class="ps-label">5 Star Rating</div>
+        <div class="ps-sub">Highly reviewed movers</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA STRIP -->
+<div class="cta-strip dark">
+  <div class="cta-strip-inner">
+    <span class="cta-strip-text">Get a free moving quote in 60 seconds.</span>
+    <a href="tel:+14375671632" class="cta-strip-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+      +1 (437) 567-1632
+    </a>
+  </div>
+</div>
+
+<!-- ═══ WHY US ════════════════════════════════════ -->
+<section class="why-sec">
+  <div class="why-head">
+    <div class="why-head-left">
+      <div class="tag"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5"/></svg>Why Choose Us</div>
+      <h2 class="why-h2">Experience the<br>Best Men Moving <em>difference</em></h2>
+    </div>
+    <div class="why-head-right">
+      No hidden fees, no surprises — just licensed, insured movers who treat your belongings with care, from your first quote to the last box unloaded.
+    </div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="wc-num">01</div>
+      <div class="wc-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <div class="wc-title">Licensed &amp; Insured</div>
+      <p class="wc-body">Fully licensed and insured movers you can trust. Your belongings are protected every step of the way with comprehensive coverage.</p>
+    </div>
+    <div class="why-card">
+      <div class="wc-num">02</div>
+      <div class="wc-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+      <div class="wc-title">Transparent Pricing</div>
+      <p class="wc-body">No hidden fees or surprises. Get upfront, honest pricing with detailed quotes before your move begins.</p>
+    </div>
+    <div class="why-card">
+      <div class="wc-num">03</div>
+      <div class="wc-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <div class="wc-title">Experienced Team</div>
+      <p class="wc-body">Professional movers trained in safe handling techniques. Years of experience with residential and commercial moves.</p>
+    </div>
+    <div class="why-card">
+      <div class="wc-num">04</div>
+      <div class="wc-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg></div>
+      <div class="wc-title">Careful Handling</div>
+      <p class="wc-body">Your belongings are treated with the utmost respect. Professional packing techniques ensure everything arrives safely.</p>
+    </div>
+    <div class="why-card">
+      <div class="wc-num">05</div>
+      <div class="wc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+      <div class="wc-title">Wide Coverage</div>
+      <p class="wc-body">Serving Toronto, GTA, and major Canadian cities. Local and long-distance moves with professional service.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-strip-inner">
+    <span class="cta-strip-text">Ready to plan your move? Call for a free quote today.</span>
+    <a href="tel:+14375671632" class="cta-strip-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+      +1 (437) 567-1632
+    </a>
+  </div>
+</div>
+
+<!-- ═══ SERVICES ══════════════════════════════════ -->
+<section class="services-sec">
+  <div class="services-inner">
+    <div class="services-head">
+      <div class="tag"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5"/></svg>Our Services</div>
+      <h2 class="services-h2">Full-service moving<br>for <em>every job</em></h2>
+      <p class="services-sub">Comprehensive moving solutions for residential and commercial clients across Toronto, the GTA, and major Canadian cities.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed1.webp" alt="Residential moving"><span class="svc-chip"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Residential</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Residential Moving</div><p class="svc-body">Professional home moving services for apartments, condos, and houses. Stress-free relocations tailored to your needs.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed2.webp" alt="Packing services"><span class="svc-chip"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>Packing</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Packing</div><p class="svc-body">Expert packing services with professional materials. Protect your belongings with our comprehensive packing solutions.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed3.webp" alt="Storage services"><span class="svc-chip"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Storage</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Storage</div><p class="svc-body">Secure short-term and long-term storage options. Climate-controlled facilities to keep your items safe.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed4.webp" alt="Commercial moving"><span class="svc-chip"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>Commercial</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Commercial Moving</div><p class="svc-body">Efficient commercial moving services for businesses. Minimize downtime with our professional team.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed5.webp" alt="Warehouse moving"><span class="svc-chip"><svg viewBox="0 0 24 24"><path d="M22 8.35V20a2 2 0 01-2 2H4a2 2 0 01-2-2V8.35"/><path d="M2 8.35L12 2l10 6.35"/></svg>Warehouse</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Warehouse Moving</div><p class="svc-body">Large-scale warehouse and distribution center relocations. Specialized equipment for industrial moves.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed6.webp" alt="Office moving"><span class="svc-chip"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Office</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Office Moving</div><p class="svc-body">Efficient office relocations with minimal business disruption. Complete office moving solutions.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed.webp" alt="Art moving"><span class="svc-chip"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M21 21H3l9-15 6 10"/></svg>Art Moving</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Art Moving</div><p class="svc-body">Specialized moving services for artwork, antiques, and high-value items. White glove art handling.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed1.webp" alt="Last mile delivery"><span class="svc-chip"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Last Mile</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Last Mile</div><p class="svc-body">Professional final delivery services for furniture and large items. White glove delivery to your door.</p></div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-photo"><img src="img/unnamed3.webp" alt="Special equipment moving"><span class="svc-chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>Special Equipment</span></div>
+        <div class="svc-body-wrap"><div class="svc-title">Special Equipment</div><p class="svc-body">Expert handling of heavy machinery, medical equipment, and specialized items. Professional equipment moving.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CTA STRIP -->
+<div class="cta-strip dark">
+  <div class="cta-strip-inner">
+    <span class="cta-strip-text">Not sure which service you need? We’ll walk you through it.</span>
+    <a href="tel:+14375671632" class="cta-strip-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+      +1 (437) 567-1632
+    </a>
+  </div>
+</div>
+
+<!-- ═══ REVIEWS / SOCIAL PROOF ════════════════════ -->
+<section class="reviews-sec">
+  <div class="reviews-inner">
+    <div class="reviews-top">
+      <div class="tag"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5"/></svg>What Our Customers Say</div>
+      <h2 class="reviews-h2">Trusted by <em>happy customers</em></h2>
+      <div class="reviews-score">
+        <span class="stars">★★★★★</span>
+        <span class="score-meta">5 Star Rating · 100+ Happy Customers · Google Guaranteed</span>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="rev-shot"><img src="img/review-183819.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-183828.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-183845.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-183909.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-183921.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-183935.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-183953.png" alt="Google review screenshot" loading="lazy"></div>
+      <div class="rev-shot"><img src="img/review-184007.png" alt="Google review screenshot" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══════════════════════════════════ -->
+<section class="process-sec">
+  <div class="process-inner">
+    <div class="process-head">
+      <div class="process-tag">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>
+        How It Works
+      </div>
+      <h2 class="process-h2">Your move in<br><em>4 simple steps</em></h2>
+    </div>
+    <div class="process-steps">
+      <div class="p-step">
+        <div class="p-step-num">1</div>
+        <div class="p-step-title">Get a Free Quote</div>
+        <p class="p-step-body">Call us or fill out the form. Get a free, no-obligation estimate in 60 seconds with upfront, honest pricing.</p>
+      </div>
+      <div class="p-step">
+        <div class="p-step-num">2</div>
+        <div class="p-step-title">Confirm Your Date</div>
+        <p class="p-step-body">Pick a moving day that works for you. We’ll lock in the details for your local or long-distance move.</p>
+      </div>
+      <div class="p-step">
+        <div class="p-step-num">3</div>
+        <div class="p-step-title">We Pack &amp; Move</div>
+        <p class="p-step-body">Our experienced team packs with professional materials and handles your belongings with the utmost care.</p>
+      </div>
+      <div class="p-step">
+        <div class="p-step-num">4</div>
+        <div class="p-step-title">Settled In</div>
+        <p class="p-step-body">We deliver everything safely to your new home or office — stress-free, on time, and ready to unpack.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-strip-inner">
+    <span class="cta-strip-text">Step 1 starts with a free quote. Let’s plan your move.</span>
+    <a href="tel:+14375671632" class="cta-strip-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+      +1 (437) 567-1632
+    </a>
+  </div>
+</div>
+
+<!-- ═══ MAP ═══════════════════════════════════════ -->
+<section class="map-sec">
+  <div class="map-inner">
+    <div class="map-head">
+      <div>
+        <div class="map-tag">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>
+          Service Area
+        </div>
+        <h2 class="map-h2">Serving Toronto, the GTA<br><em>&amp; major Canadian cities</em></h2>
+      </div>
+    </div>
+    <div class="map-layout">
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d369000!2d-79.38!3d43.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sca!4v1"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <div>
+        <div class="map-sidebar-title">Cities we serve</div>
+        <div class="map-sidebar">
+          <div class="map-city"><span class="map-city-dot"></span>Toronto</div>
+          <div class="map-city"><span class="map-city-dot"></span>Mississauga</div>
+          <div class="map-city"><span class="map-city-dot"></span>Brampton</div>
+          <div class="map-city"><span class="map-city-dot"></span>Vancouver</div>
+          <div class="map-city"><span class="map-city-dot"></span>Calgary</div>
+          <div class="map-city"><span class="map-city-dot"></span>Edmonton</div>
+          <div class="map-city"><span class="map-city-dot"></span>Ottawa</div>
+          <div class="map-city"><span class="map-city-dot"></span>Hamilton</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-strip-inner">
+    <span class="cta-strip-text">Local or long-distance — Toronto, GTA &amp; Canada-wide. Call today.</span>
+    <a href="tel:+14375671632" class="cta-strip-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+      +1 (437) 567-1632
+    </a>
+  </div>
+</div>
+
+<!-- ═══ FAQ ═══════════════════════════════════════ -->
+<section class="faq-sec">
+  <div class="faq-inner">
+    <div class="faq-head">
+      <div class="faq-head-left">
+        <div class="tag"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5"/></svg>FAQ</div>
+        <h2 class="faq-h2">Common <em>questions</em><br>answered</h2>
+      </div>
+      <div class="faq-head-right">
+        Still have questions? We’re easy to reach.
+        Call us at <a href="tel:+14375671632">+1 (437) 567-1632</a> or
+        <a href="#footer-form-card">request a free quote</a>
+        and we’ll get back to you shortly.
+      </div>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button type="button" class="faq-btn">
+          What areas do you serve?
+          <div class="faq-toggle"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+        </button>
+        <div class="faq-ans">We serve Toronto, the GTA, and major Canadian cities including Mississauga, Brampton, Vancouver, Calgary, Edmonton, Ottawa, and Hamilton — for both local and long-distance moves.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-btn">
+          Are you licensed and insured?
+          <div class="faq-toggle"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+        </button>
+        <div class="faq-ans">Yes. We are fully licensed and insured, and Google Guaranteed. Your belongings are protected every step of the way.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-btn">
+          How does your pricing work?
+          <div class="faq-toggle"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+        </button>
+        <div class="faq-ans">No hidden fees or surprises — you get upfront, honest pricing with a detailed quote. Get your free estimate in 60 seconds.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-btn">
+          What moving services do you offer?
+          <div class="faq-toggle"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+        </button>
+        <div class="faq-ans">Residential, commercial, and long-distance moving, plus packing, storage, warehouse, office, art, last-mile delivery, and special-equipment handling.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-btn">
+          Do you offer storage?
+          <div class="faq-toggle"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+        </button>
+        <div class="faq-ans">Yes — secure short-term and long-term storage in climate-controlled facilities to keep your items safe.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-strip-inner">
+    <span class="cta-strip-text">Still have questions? We’d love to hear from you.</span>
+    <a href="tel:+14375671632" class="cta-strip-btn">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>
+      +1 (437) 567-1632
+    </a>
+  </div>
+</div>
+
+<!-- ═══ FOOTER FORM ════════════════════════════════ -->
+<section class="footer-form-sec">
+  <div class="ff-outer">
+    <div class="ff-left">
+      <div class="ff-eyebrow">Get in touch</div>
+      <h2 class="ff-h2">Ready to plan<br>your <em>move?</em></h2>
+      <p class="ff-body">Fill out the form and we’ll reach out with your free estimate. No hidden fees, no obligation.</p>
+      <div class="ff-contact-items">
+        <div class="ff-ci">
+          <div class="ff-ci-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg></div>
+          <div>
+            <div class="ff-ci-label">Phone</div>
+            <div class="ff-ci-val"><a href="tel:+14375671632">+1 (437) 567-1632</a></div>
+          </div>
+        </div>
+        <div class="ff-ci">
+          <div class="ff-ci-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div>
+            <div class="ff-ci-label">Email</div>
+            <div class="ff-ci-val"><a href="mailto:movingbestmen@gmail.com">movingbestmen@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="ff-ci">
+          <div class="ff-ci-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <div class="ff-ci-label">Service Area</div>
+            <div class="ff-ci-val">Toronto, GTA &amp; major Canadian cities</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ff-right">
+      <div class="ff-form-card" id="footer-form-card">
+        <div class="ff-form-title">Get your free quote</div>
+        <div class="ff-form-sub">Free estimate in 60 seconds — we’ll follow up shortly</div>
+        <div class="ff-row">
+          <div class="ff-field full">
+            <label>Pickup Location</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <input type="text" placeholder="123 Queen St W, Toronto ON" id="ff-from"/>
+            </div>
+          </div>
+          <div class="ff-field full">
+            <label>Drop-off Location</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <input type="text" placeholder="456 King St E, Mississauga ON" id="ff-to"/>
+            </div>
+          </div>
+          <div class="ff-field">
+            <label>First Name</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <input type="text" placeholder="Jane" id="ff-firstname"/>
+            </div>
+          </div>
+          <div class="ff-field">
+            <label>Last Name</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <input type="text" placeholder="Doe" id="ff-lastname"/>
+            </div>
+          </div>
+          <div class="ff-field">
+            <label>Phone Number</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg></div>
+              <input type="tel" placeholder="(437) 000-0000" id="ff-phone"/>
+            </div>
+          </div>
+          <div class="ff-field">
+            <label>Email Address</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <input type="email" placeholder="jane@email.com" id="ff-email"/>
+            </div>
+          </div>
+          <div class="ff-field full">
+            <label>Preferred Moving Date</label>
+            <div class="ff-inp-row">
+              <div class="ff-inp-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+              <input type="date" id="ff-date"/>
+            </div>
+          </div>
+          <div class="ff-field full">
+            <button class="btn-ff" type="button" onclick="submitFooterForm()">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              Request My Free Quote
+            </button>
+          </div>
+        </div>
+        <p class="ff-disc">By submitting you agree to be contacted regarding your move. We never sell your information.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════ -->
+<footer>
+  <div>
+    <strong>Best Men Moving</strong> &nbsp;·&nbsp; Toronto, GTA &amp; major Canadian cities &nbsp;·&nbsp;
+    Your trusted moving partner
+  </div>
+  <div>
+    <a href="tel:+14375671632">+1 (437) 567-1632</a>
+    &nbsp;·&nbsp; <a href="mailto:movingbestmen@gmail.com">movingbestmen@gmail.com</a>
+    &nbsp;·&nbsp; &copy; 2026 Best Men Moving. All rights reserved.
+  </div>
+</footer>
+
+<script>
+// ── PAGE VARIANTS (driven by ?p= param) ──────────────────
+(function(){
+  var pages = {
+    'moving': {
+      title: 'Best Men Moving — Stress-Free Residential & Commercial Moving in Toronto & the GTA',
+      h1: 'Stress-Free Moving<br><span class="keyword">with Best Men Moving</span>',
+      sub: 'Professional residential, commercial, and long-distance moving services across Toronto, GTA, and major Canadian cities. Your trusted moving partner.'
+    },
+    'residential-moving': {
+      title: 'Residential Moving in Toronto & the GTA | Best Men Moving',
+      h1: 'Residential<br><span class="keyword">Moving Experts</span>',
+      sub: 'Professional home moving services for apartments, condos, and houses. Stress-free relocations tailored to your needs.'
+    },
+    'commercial-moving': {
+      title: 'Commercial Moving in Toronto & the GTA | Best Men Moving',
+      h1: 'Commercial<br><span class="keyword">Moving Services</span>',
+      sub: 'Efficient commercial and office moving services for businesses. Minimize downtime with our professional team.'
+    },
+    'long-distance': {
+      title: 'Long-Distance Moving Across Canada | Best Men Moving',
+      h1: 'Long-Distance<br><span class="keyword">Movers You Trust</span>',
+      sub: 'Serving Toronto, GTA, and major Canadian cities. Local and long-distance moves with professional service.'
+    },
+    'packing': {
+      title: 'Professional Packing Services in Toronto | Best Men Moving',
+      h1: 'Expert<br><span class="keyword">Packing Services</span>',
+      sub: 'Expert packing services with professional materials. Protect your belongings with our comprehensive packing solutions.'
+    },
+    'storage': {
+      title: 'Secure Storage in Toronto & the GTA | Best Men Moving',
+      h1: 'Secure<br><span class="keyword">Storage Solutions</span>',
+      sub: 'Secure short-term and long-term storage options. Climate-controlled facilities to keep your items safe.'
+    }
+  };
+  var p = new URLSearchParams(window.location.search).get('p') || 'moving';
+  var cfg = pages[p] || pages['moving'];
+  document.title = cfg.title;
+  document.getElementById('hero-headline').innerHTML = cfg.h1;
+  document.getElementById('hero-sub').textContent = cfg.sub;
+})();
+
+// ── SHARED API SUBMIT (Service1 CRM) ─────────────────────
+// Best Men Moving's Service1 company ID — set to the real ID in production. (PENDING INPUT)
+var SERVICE1_COMPANY_ID = 1;
+var SERVICE1_API_BASE = 'https://account.helloservice1.com';
+
+function submitToService1(data, formEl) {
+  var params = new URLSearchParams(window.location.search);
+
+  var body = {
+    companyId:    SERVICE1_COMPANY_ID,
+    firstName:    data.firstname || '',
+    lastName:     data.lastname || '',
+    email:        data.email || '',
+    phone:        data.phone || '',
+    fromLocation: data.from || '',
+    toLocation:   data.to || '',
+    date:         data.date || '',
+    utmSource:    params.get('utm_source'),
+    utmMedium:    params.get('utm_medium'),
+    utmCampaign:  params.get('utm_campaign'),
+    referrerUrl:  document.referrer || null
+  };
+
+  fetch(SERVICE1_API_BASE + '/api/bookings/quote-request', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  }).catch(function(){});
+
+  var successHTML = '<div class="form-success">' +
+    '<div class="form-success-ring"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>' +
+    '<h3>You\'re all set!</h3>' +
+    '<p>We received your request and will follow up shortly with your free moving estimate.</p>' +
+    '<a href="tel:+14375671632" class="btn-call"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v3z"/></svg>+1 (437) 567-1632</a>' +
+    '</div>';
+  formEl.innerHTML = successHTML;
+}
+
+// ── HERO FORM ─────────────────────────────────────────────
+function submitHeroForm() {
+  var card = document.getElementById('hero-form-card');
+  submitToService1({
+    from:      document.getElementById('h-from').value,
+    to:        document.getElementById('h-to').value,
+    firstname: document.getElementById('h-firstname').value,
+    lastname:  document.getElementById('h-lastname').value,
+    phone:     document.getElementById('h-phone').value,
+    email:     document.getElementById('h-email').value,
+    date:      document.getElementById('h-date').value
+  }, card);
+}
+
+// ── FOOTER FORM ───────────────────────────────────────────
+function submitFooterForm() {
+  var card = document.getElementById('footer-form-card');
+  submitToService1({
+    from:      document.getElementById('ff-from').value,
+    to:        document.getElementById('ff-to').value,
+    firstname: document.getElementById('ff-firstname').value,
+    lastname:  document.getElementById('ff-lastname').value,
+    phone:     document.getElementById('ff-phone').value,
+    email:     document.getElementById('ff-email').value,
+    date:      document.getElementById('ff-date').value
+  }, card);
+}
+
+// ── FAQ accordion ──
+document.querySelectorAll('.faq-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.closest('.faq-item');
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(fi){
+      fi.classList.remove('open');
+    });
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
